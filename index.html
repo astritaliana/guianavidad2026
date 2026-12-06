@@ -18,9 +18,9 @@
   Ejemplo: https://payhip.com/b/AbCd1
 -->
 <script>
-  window.GUIA_URL_COMPRA = "https://payhip.com/b/PENDIENTE";      // Guía 9,90 €
-  window.PACK_URL_COMPRA = "https://payhip.com/b/PENDIENTE-PACK"; // Pack Mesa revisada 24,90 €
-  window.CHECKLIST_URL   = "https://payhip.com/b/PENDIENTE-GRATIS"; // Checklist gratis (pide correo)
+  window.GUIA_URL_COMPRA = "https://payhip.com/b/4rxQo";      // Guía 9,90 €
+  window.PACK_URL_COMPRA = "https://payhip.com/b/2Yivw"; // Pack Mesa revisada 24,90 €
+  window.CHECKLIST_URL   = "https://payhip.com/b/DGhp5"; // Checklist gratis (pide correo)
 </script>
 <!-- Meta Pixel: pegar aquí el código del píxel de Di Santi Events cuando exista (para medir la campaña). -->
 <style>
@@ -127,6 +127,11 @@
   /* autora */
   .about .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
   .portrait{aspect-ratio:4/5;border-radius:200px 200px 16px 16px;background:linear-gradient(170deg,var(--bg2),#dccdb6);display:flex;align-items:flex-end;justify-content:center;overflow:hidden;color:var(--soft);font-size:13px;padding-bottom:20px}
+  .gal{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:34px}
+  .gal figure{margin:0}
+  .gal img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:14px;display:block}
+  .gal figcaption{font-size:13px;color:var(--soft);margin-top:8px}
+  @media(max-width:760px){.gal{grid-template-columns:repeat(2,1fr)}}
   .portrait img{width:100%;height:100%;object-fit:cover}
   .about blockquote{font-family:"Cormorant Garamond",serif;font-size:clamp(26px,3vw,34px);line-height:1.25;margin:20px 0 26px;font-style:italic}
 
@@ -194,7 +199,7 @@
 <header class="hero">
   <div class="wrap">
     <div class="reveal">
-      <span class="eyebrow">Guía práctica 2026 · 39 páginas</span>
+      <span class="eyebrow">Guía práctica 2026 · 43 páginas</span>
       <h1>Este año, la mesa de Navidad <em>la pones tú</em>, y todos querrán la foto.</h1>
       <p class="lead">El método que usamos en Di Santi Events para montar mesas navideñas en Madrid, explicado paso a paso para que lo hagas en casa: sin estrés, sin gastar de más y con un resultado de revista.</p>
       <ul class="checks">
@@ -292,12 +297,25 @@
   </div>
 </section>
 
+<!-- D · DESEO: mesas reales -->
+<section style="padding-top:0">
+  <div class="wrap">
+    <span class="eyebrow">Mesas reales de Di Santi Events</span>
+    <h2 class="reveal">Así quedan las mesas con este método</h2>
+    <div class="gal reveal">
+      <figure><img src="img/IMG_5258.jpg" alt="Mesa de Navidad en rojo y dorado con centro de frutas" loading="lazy"><figcaption>Rojo y dorado clásico</figcaption></figure>
+      <figure><img src="img/IMG_5257.jpg" alt="Plato con servilleta burdeos y bajoplato dorado" loading="lazy"><figcaption>Servilleta en lazo y bajoplato dorado</figcaption></figure>
+      <figure><img src="img/f_5754.jpg" alt="Mesa navideña en blanco, plata y verde" loading="lazy"><figcaption>Blanco, plata y verde</figcaption></figure>
+      <figure><img src="img/f_7926.jpg" alt="Camino de pino natural con velas" loading="lazy"><figcaption>Camino de pino natural</figcaption></figure>
+    </div>
+  </div>
+</section>
+
 <!-- D · DESEO: autora -->
 <section class="about" style="background:#fffaf2">
   <div class="wrap">
     <div class="portrait reveal">
-      <!-- Sustituir por una foto de Astrid con una de sus mesas: <img src="astrid-mesa.jpg" alt="Astrid Di Santi con una mesa navideña"> -->
-      Foto de Astrid con una de sus mesas
+      <img src="img/f_5265.jpg" alt="Astrid Di Santi brindando junto a una de sus mesas de Navidad" loading="lazy">
     </div>
     <div class="reveal">
       <span class="eyebrow"><span class="num">05</span>Quién está detrás</span>
@@ -319,7 +337,7 @@
     <div class="card reveal">
       <span class="countdown" id="countdown">Quedan pocos días para Nochebuena</span>
       <ul>
-        <li>Guía práctica 2026 en PDF de 39 páginas, para imprimir o leer en el móvil</li>
+        <li>Guía práctica 2026 en PDF de 43 páginas, para imprimir o leer en el móvil</li>
         <li>Tendencias 2026, 4 estilos y presupuesto orientativo por estilo</li>
         <li>Lámina de cómo poner la mesa, doblado de servilletas y 7 errores a evitar</li>
         <li>Cuenta atrás de montaje y 4 plantillas imprimibles</li>
