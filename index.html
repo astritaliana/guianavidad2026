@@ -9,6 +9,7 @@
 <meta property="og:description" content="Tu mesa de Navidad, paso a paso y sin estrés. PDF descargable al instante.">
 <meta property="og:type" content="website">
 <meta name="theme-color" content="#f6f0e6">
+<meta name="robots" content="noindex"><!-- quitar al lanzar -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
@@ -16,7 +17,11 @@
   CONFIGURACIÓN (Pablo): cuando Astrid cree el producto en Payhip, pegar aquí su enlace.
   Ejemplo: https://payhip.com/b/AbCd1
 -->
-<script>window.GUIA_URL_COMPRA = "https://payhip.com/b/PENDIENTE";</script>
+<script>
+  window.GUIA_URL_COMPRA = "https://payhip.com/b/PENDIENTE";      // Guía 9,90 €
+  window.PACK_URL_COMPRA = "https://payhip.com/b/PENDIENTE-PACK"; // Pack Mesa revisada 24,90 €
+  window.CHECKLIST_URL   = "https://payhip.com/b/PENDIENTE-GRATIS"; // Checklist gratis (pide correo)
+</script>
 <!-- Meta Pixel: pegar aquí el código del píxel de Di Santi Events cuando exista (para medir la campaña). -->
 <style>
   :root{
@@ -44,7 +49,7 @@
   .bar b{color:#fff;font-weight:500}
   nav{position:sticky;top:0;z-index:20;background:rgba(246,240,230,.86);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
   nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
-  .logo{font-family:"Cormorant Garamond",serif;font-size:25px;text-decoration:none;letter-spacing:.01em}
+  .logo{font-family:"Cormorant Garamond",serif;font-size:25px;text-decoration:none;letter-spacing:.01em;display:flex;align-items:center;white-space:nowrap}
   .logo i{color:var(--red)}
 
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;background:var(--red);color:#fff;text-decoration:none;padding:17px 32px;border-radius:999px;font-size:15px;font-weight:500;letter-spacing:.02em;transition:transform .2s, background .2s;border:0;cursor:pointer}
@@ -91,6 +96,11 @@
   .ch h3{margin-bottom:8px}
   .ch p{color:var(--soft);font-size:15.5px;margin:0}
 
+  .peek{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;margin-top:56px}
+  .peek figure{margin:0}
+  .peek img{border-radius:6px;box-shadow:0 24px 40px -24px rgba(0,0,0,.45);border:1px solid var(--line)}
+  .peek figcaption{font-size:13px;color:var(--soft);margin-top:10px;text-align:center}
+  @media (max-width:860px){ .peek{grid-template-columns:1fr 1fr} .peek figure:last-child{display:none} }
   /* estilos (sección oscura) */
   .dark{background:var(--green);color:#f3ecdf}
   .dark .lead{color:#c9c2b4}
@@ -149,6 +159,7 @@
   /* botón fijo en móvil */
   .sticky-buy{display:none}
   @media (max-width:860px){
+    #gratis .wrap{grid-template-columns:1fr!important}
     section{padding:80px 0}
     .hero{padding:44px 0 70px}
     .hero .wrap,.about .wrap{grid-template-columns:1fr;gap:44px}
@@ -174,7 +185,7 @@
 
 <nav>
   <div class="wrap">
-    <a class="logo" href="#">Di Santi <i>Events</i></a>
+    <a class="logo" href="#"><img src="logo-disanti.png" alt="" style="width:38px;height:38px;border-radius:50%;vertical-align:middle;margin-right:10px">Di Santi <i>Events</i></a>
     <a class="btn sm buy" href="#comprar" data-cta="nav">Quiero la guía · 9,90 €</a>
   </div>
 </nav>
@@ -183,7 +194,7 @@
 <header class="hero">
   <div class="wrap">
     <div class="reveal">
-      <span class="eyebrow">Guía práctica 2026</span>
+      <span class="eyebrow">Guía práctica 2026 · 39 páginas</span>
       <h1>Este año, la mesa de Navidad <em>la pones tú</em>, y todos querrán la foto.</h1>
       <p class="lead">El método que usamos en Di Santi Events para montar mesas navideñas en Madrid, explicado paso a paso para que lo hagas en casa: sin estrés, sin gastar de más y con un resultado de revista.</p>
       <ul class="checks">
@@ -195,13 +206,7 @@
       <p class="note">PDF descargable al momento. Para imprimir o usar en el móvil.</p>
     </div>
     <div class="cover-stage reveal">
-      <div class="cover" aria-label="Portada de la guía">
-        <!-- Sustituir por la portada real: <img src="portada-2026.jpg" alt="Portada de la guía 2026"> -->
-        <span class="year">2026</span>
-        <div class="t1">Di Santi Events</div>
-        <div class="t2">Decora tu mesa <i>navideña</i> con encanto y estilo</div>
-        <div class="t3">Guía práctica paso a paso</div>
-      </div>
+      <div class="cover" aria-label="Portada de la guía"><img src="img/p1.jpg" alt="Portada de la Guía práctica 2026 de Di Santi Events"></div>
     </div>
   </div>
 </header>
@@ -232,6 +237,11 @@
       <div class="ch reveal"><span class="n">IV</span><div><h3>Ambientación</h3><p>Música, un aroma navideño propio, fotos familiares, cenas con niños, mascotas o espacios pequeños, y cómo adaptar tu mesa a Nochevieja y Reyes.</p></div></div>
       <div class="ch reveal"><span class="n">V</span><div><h3>Organización e imprimibles</h3><p>Cuenta atrás de montaje (una semana antes, dos días antes y el mismo día) y 4 plantillas: materiales, plan de mesa, moodboard y ambientación.</p></div></div>
       <div class="ch reveal"><span class="n">✦</span><div><h3>Ejemplos visuales</h3><p>Mesas decoradas reales para que veas el resultado antes de empezar y copies lo que te guste.</p></div></div>
+    </div>
+    <div class="peek reveal">
+      <figure><img src="img/p7.jpg" alt="Página de estilos y paletas 2026" loading="lazy"><figcaption>4 estilos con su paleta 2026</figcaption></figure>
+      <figure><img src="img/p18.jpg" alt="Lámina de cómo poner una mesa formal" loading="lazy"><figcaption>Lámina de mesa formal y casual</figcaption></figure>
+      <figure><img src="img/p34.jpg" alt="Plantilla de plan de mesa" loading="lazy"><figcaption>Plantillas para imprimir</figcaption></figure>
     </div>
   </div>
 </section>
@@ -309,7 +319,7 @@
     <div class="card reveal">
       <span class="countdown" id="countdown">Quedan pocos días para Nochebuena</span>
       <ul>
-        <li>Guía práctica 2026 en PDF de 40 páginas, para imprimir o leer en el móvil</li>
+        <li>Guía práctica 2026 en PDF de 39 páginas, para imprimir o leer en el móvil</li>
         <li>Tendencias 2026, 4 estilos y presupuesto orientativo por estilo</li>
         <li>Lámina de cómo poner la mesa, doblado de servilletas y 7 errores a evitar</li>
         <li>Cuenta atrás de montaje y 4 plantillas imprimibles</li>
@@ -319,6 +329,42 @@
       <p class="note" style="margin:0 0 26px">Pago único · IVA incluido · Descarga inmediata</p>
       <a class="btn buy" href="#comprar" data-cta="oferta" style="width:100%;max-width:420px">Comprar y descargar ahora</a>
       <div class="secure"><span>🔒 Pago seguro con tarjeta, Apple Pay o PayPal</span><span>✉️ Recibes el enlace en tu correo al instante</span></div>
+    </div>
+  </div>
+</section>
+
+
+<!-- PACK MESA REVISADA -->
+<section id="pack" style="padding-top:0;background:var(--bg2)">
+  <div class="wrap">
+    <div class="card reveal" style="margin-top:0;border-color:var(--gold);background:#fff">
+      <span class="eyebrow">Opción con revisión personal · solo 20 plazas</span>
+      <h2 style="font-size:clamp(32px,4vw,46px);margin:12px 0 10px">Tu mesa de Navidad, revisada por mí</h2>
+      <p class="note" style="margin:0 0 24px;font-size:15px">Me mandas una foto y te digo qué cambiar para que quede preciosa con lo que ya tienes.</p>
+      <ul>
+        <li>La Guía práctica 2026 completa, para descargar al momento</li>
+        <li>5 ajustes concretos para tu mesa, a partir de tus fotos, en 48 h</li>
+        <li>Una propuesta de centro de mesa pensada para tu mesa y tu presupuesto</li>
+      </ul>
+      <div class="price" style="font-size:60px">24,90<small> €</small></div>
+      <p class="note" style="margin:0 0 22px">Pedidos hasta el 22 de diciembre</p>
+      <a class="btn buy-pack" href="#pack" style="width:100%;max-width:420px;background:var(--green)">Quiero mi mesa revisada</a>
+      <p class="note">Mi compromiso: si no te respondo en 48 h desde que me envías las fotos, te devuelvo los 15 € de la revisión y te quedas la guía.</p>
+    </div>
+  </div>
+</section>
+
+<!-- CHECKLIST GRATIS -->
+<section id="gratis" class="dark" style="padding:80px 0">
+  <div class="wrap" style="display:grid;grid-template-columns:1.2fr .8fr;gap:40px;align-items:center">
+    <div class="reveal">
+      <span class="eyebrow">Gratis</span>
+      <h2 style="color:#fff;margin:12px 0 14px">¿Aún no lo tienes claro? Empieza por el checklist</h2>
+      <p class="lead">«Checklist mesa de Navidad 2026: 25 cosas que no se te pueden olvidar». Dos páginas para imprimir y pegar en la nevera. Te lo envío a tu correo al momento.</p>
+    </div>
+    <div class="reveal" style="text-align:center">
+      <a class="btn light get-checklist" href="#gratis" style="width:100%">Descargar checklist gratis</a>
+      <p class="note" style="color:#c9c2b4">Solo te pido tu correo. Te escribiré unas pocas veces antes de Navidad con ideas para tu mesa.</p>
     </div>
   </div>
 </section>
@@ -333,6 +379,7 @@
       <details><summary>¿Sirve fuera de España?</summary><p>Sí. Es un PDF en español que puedes comprar y usar desde cualquier país.</p></details>
       <details><summary>¿Sirve si mi mesa o mi salón son pequeños?</summary><p>Sí. Hay un apartado específico para espacios pequeños, y otro para cenas con niños o mascotas.</p></details>
       <details><summary>¿Es la misma guía de 2025?</summary><p>Es la edición 2026: mismas bases que la de 2025, con tendencias y paletas actualizadas y páginas nuevas (cuenta atrás de montaje, presupuesto por estilo, errores comunes, servilletas, Nochevieja y Reyes). Las plantillas ahora vienen dentro del PDF.</p></details>
+      <details><summary>¿Qué es el pack «Mesa revisada»?</summary><p>Es la guía más mi revisión personal: tras la compra me envías de 1 a 3 fotos de tu mesa (o de lo que tienes), las medidas y tu idea, y en 48 h te respondo con 5 ajustes concretos y una propuesta de centro de mesa. Solo hay 20 plazas.</p></details>
       <details><summary>¿Puedo imprimirla?</summary><p>Sí. Está pensada para leerla en el móvil o imprimirla, sobre todo las plantillas y checklists.</p></details>
       <details><summary>¿Y si tengo un problema con la descarga?</summary><p>Escríbenos a <a href="mailto:eventos@astriddisanti.com">eventos@astriddisanti.com</a> y te la enviamos en menos de 24 horas.</p></details>
     </div>
@@ -367,6 +414,13 @@
         if (window.fbq) fbq('track', 'InitiateCheckout', {content_name:'Guia mesa navidad 2026', value:9.90, currency:'EUR'});
       });
     });
+  })();
+
+  (function(){
+    var qs = location.search;
+    function set(sel, url){ if (url && url.indexOf('PENDIENTE') === -1) document.querySelectorAll(sel).forEach(function(a){ a.href = url + qs; }); }
+    set('.buy-pack', window.PACK_URL_COMPRA); set('.get-checklist', window.CHECKLIST_URL);
+    document.querySelectorAll('.get-checklist').forEach(function(a){ a.addEventListener('click', function(){ if (window.fbq) fbq('track','Lead'); }); });
   })();
 
   // Cuenta atrás honesta: días que faltan para Nochebuena.
